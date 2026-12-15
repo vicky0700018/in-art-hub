@@ -57,7 +57,7 @@ function Home() {
               <Reveal key={c.id} delay={i * 80}>
                 <Link to="/shop" search={{ cat: c.id }} className="group relative block aspect-[4/5] overflow-hidden rounded-2xl md:aspect-[5/4]">
                   <SafeImg src={c.image} alt={c.name} className="h-full w-full object-cover transition-transform duration-[1400ms] group-hover:scale-110" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/10 to-transparent" />
+                  <div className="absolute inset-0 bg-linear-to-t from-primary/80 via-primary/10 to-transparent" />
                   <div className="absolute inset-x-0 bottom-0 p-5 md:p-7">
                     <h3 className="text-2xl text-primary-foreground md:text-3xl">{c.name}</h3>
                     <span className="mt-2 inline-flex items-center gap-1.5 text-xs uppercase tracking-widest text-gold-soft transition-all group-hover:gap-3">Explore <ArrowRight className="h-3.5 w-3.5" /></span>
@@ -115,7 +115,7 @@ function Home() {
                 <Reveal key={c.id} delay={i * 100}>
                   <Link to="/collections" hash={c.id} className="group relative block aspect-[16/10] overflow-hidden rounded-2xl">
                     <SafeImg src={c.banner} alt={c.name} className="h-full w-full object-cover transition-transform duration-[1400ms] group-hover:scale-105" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-primary/85 to-transparent" />
+                    <div className="absolute inset-0 bg-linear-to-t from-primary/85 to-transparent" />
                     <div className="absolute bottom-0 p-6 md:p-8">
                       <h3 className="text-3xl text-primary-foreground">{c.name}</h3>
                       <p className="mt-2 max-w-md text-sm text-primary-foreground/75">{c.description}</p>
